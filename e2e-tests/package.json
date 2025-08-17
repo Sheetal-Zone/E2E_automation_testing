@@ -1,0 +1,27 @@
+{
+  "name": "e2e-tests",
+  "version": "1.0.0",
+  "description": "End-to-End testing suite for Angular Web App",
+  "private": true,
+  "scripts": {
+    "test:e2e": "cypress run",
+    "test:e2e:open": "cypress open",
+    "test:e2e:login": "cypress run --spec 'cypress/e2e/login.cy.ts'",
+    "test:e2e:feedback": "cypress run --spec 'cypress/e2e/feedback-form.cy.ts'",
+    "test:e2e:api": "cypress run --spec 'cypress/e2e/api-button-click.cy.ts'",
+    "test:e2e:navigation": "cypress run --spec 'cypress/e2e/navigation.cy.ts'",
+    "test:e2e:validation": "cypress run --spec 'cypress/e2e/api-response-validation.cy.ts'",
+    "test:e2e:all": "cypress run --spec 'cypress/e2e/**/*.cy.ts'"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.3"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "angular"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
